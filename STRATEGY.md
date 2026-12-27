@@ -30,3 +30,5 @@ The detector is both alarm and critic: it "screamed" before the chef reacted, so
 ## Usage
 
 Run `main.ts` with a TypeScript-capable runtime (for example, `bun run main.ts`). It validates the line, then writes it to `entry.txt` inside `MAKEFUN_OUTPUT_DIR`, defaulting to `/output` when that environment variable is not set.
+
+Validated locally before submission.
